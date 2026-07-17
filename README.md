@@ -2,7 +2,7 @@
 
 A research project evaluating **weak supervision (Snorkel)** as a cost-effective alternative to manual annotation for **Aspect-Based Sentiment Analysis (ABSA)** on Vietnamese e-commerce product reviews from [Tiki.vn](https://tiki.vn).
 
-> **Course:** DSP391m — Data Science Project | **Institution:** FPT University, Ho Chi Minh City, Vietnam
+> **Course project for DSP391m (Data Science Project) at FPT University — Spring 2026**
 
 ---
 
