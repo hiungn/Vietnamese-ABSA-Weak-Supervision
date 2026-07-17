@@ -1,0 +1,101 @@
+<div class="job-card {{ job.status.value }}" id="job-{{ job.id }}" data-job-id="{{ job.id }}">
+    <div class="job-header">
+        <div class="job-info">
+            <span class="platform-badge {{ job.platform }}">{{ job.platform }}</span>
+            <span class="job-id">#{{ job.id }}</span>
+        </div>
+        <span class="status-badge {{ job.status.value }}">
+            {% if job.status.value == 'running' %}
+                <span class="status-dot pulse"></span>
+            {% endif %}
+            {{ job.status.value }}
+        </span>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-wrapper">
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ job.progress.progress_percent }}%"></div>
+        </div>
+        <span class="progress-text">
+            {{ job.progress.processed_products }}/{{ job.progress.total_products }} products
+        </span>
+    </div>
+
+    <!-- Stats -->
+    <div class="job-stats">
+        <div class="stat">
+            <span class="stat-value" id="reviews-{{ job.id }}">{{ job.review_count }}</span>
+            <span class="stat-label">Reviews</span>
+        </div>
+        <div class="stat">
+            <span class="stat-value">{{ job.progress.error_count }}</span>
+            <span class="stat-label">Errors</span>
+        </div>
+        {% if job.started_at %}
+        <div class="stat">
+            <span class="stat-value">{{ job.started_at.strftime('%H:%M') }}</span>
+            <span class="stat-label">Started</span>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Message -->
+    {% if job.progress.message or job.error_message %}
+    <p class="job-message">{{ job.progress.message or job.error_message }}</p>
+    {% endif %}
+
+    <!-- Actions -->
+    <div class="job-actions">
+        {% if job.status.value == 'running' %}
+            <button class="btn btn-small btn-warning" onclick="pauseJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="6" y="4" width="4" height="16"></rect>
+                    <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+                Pause
+            </button>
+            <button class="btn btn-small btn-danger" onclick="stopJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                </svg>
+                Stop
+            </button>
+        {% elif job.status.value == 'paused' %}
+            <button class="btn btn-small btn-success" onclick="resumeJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                Resume
+            </button>
+            <button class="btn btn-small btn-danger" onclick="stopJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                </svg>
+                Stop
+            </button>
+        {% elif job.status.value in ['completed', 'stopped'] %}
+            <button class="btn btn-small btn-secondary" onclick="previewJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                Preview
+            </button>
+            <a href="/api/crawl/{{ job.id }}/export" class="btn btn-small btn-primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Export CSV
+            </a>
+            <button class="btn btn-small btn-ghost" onclick="deleteJob('{{ job.id }}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="3 6 5 6 21 6"></polyline>
+                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                </svg>
+            </button>
+        {% endif %}
+    </div>
+</div>

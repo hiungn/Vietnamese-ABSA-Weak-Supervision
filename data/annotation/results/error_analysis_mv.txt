@@ -1,0 +1,323 @@
+ERROR ANALYSIS — Custom MV
+Gold set: 500 reviews | Aspects: ['QUALITY', 'DELIVERY', 'PACKAGING', 'SERVICE', 'AUTHENTICITY']
+======================================================================
+
+[QUALITY] 327 errors / 500 (65.4%)
+--------------------------------------------------
+
+  >> FALSE POSITIVE (predict POS/NEG, gold=NONE) (5 cases)
+  [3*] Gold=NONE | Pred=NEG
+  xin lỗi, tại sao mình không nhận được áo mưa quà tặng cho đơn hàng 311k trong 20.***
+
+  [4*] Gold=NONE | Pred=NEG
+  Mua nhiều lần trước cũng bị như vậy nhưng mình không phàn nàn vì mình ở xa, vận chuyển xa nên hay bị lỗi mình thông cảm, nhưng nhiều lần quá rồi đâm r
+
+  [4*] Gold=NONE | Pred=NEG
+  Vận chuyển rất tốt. Chưa sử dụng nhưng nhìn là biết hàng chính hãng.
+
+  [2*] Gold=NONE | Pred=POS
+  Tiki ơi book care dạo này chất lượng đi xuống quá
+
+  [5*] Gold=NONE | Pred=POS
+  Giao hàng quá nhanh, chất lượng chưa biết thế nào nhưng sản phẩm giá rẻ mà được đóng gói cẩn thận, hộp xịn đầy đủ thông tin, nhận hàng bất ngờ. 5* chắ
+
+
+  >> FALSE NEGATIVE (predict NONE, gold=POS/NEG) (261 cases)
+  [2*] Gold=NEG | Pred=NONE
+  nhìn thì đẹp mà lúc dùng không tiện chút nào. đố bạn nào múc đồ ăn nóng vô rồi cầm tay không gài được nắp á. Ban đầu tưởng hộp đựng 2 lớp, ai nhè là c
+
+  [3*] Gold=NEG | Pred=NONE
+  Móp góc sách, còn lại ok r ah
+
+  [2*] Gold=NEG | Pred=NONE
+  Bìa sách màu hơi cũ, như là lâu rồi ko bán được.
+
+  [4*] Gold=POS | Pred=NONE
+  Kiểu đẹp Mỏng hơn các kỳ trc
+
+  [4*] Gold=NEG | Pred=NONE
+  Van đã bị vặn ra nên không biết chất và lượng thế nào
+
+  [5*] Gold=POS | Pred=NONE
+  dây da đẹp.chat lượng thi ok sao voi sản phẩm cùng giá
+
+  [4*] Gold=POS | Pred=NONE
+  Sách thì ok mà phần bookcare kèm theo nhìn thấy chán
+
+  [3*] Gold=NEU | Pred=NONE
+  Ống hút giống hình, hơi mềm
+
+
+  >> WRONG POLARITY (POS<->NEG) (61 cases)
+  [2*] Gold=NEG | Pred=POS
+  chất lượng vải kém Không như hình ảnh
+
+  [3*] Gold=NEG | Pred=POS
+  Gối khá bé, và nghe nhiều nhận xét là gối cứng nên mình mới mua, nhưng lúc nhận thấy chả cứng tẹo nào luôn, khá là xẹp và thấp so với tưởng tượng của 
+
+  [1*] Gold=NEG | Pred=POS
+  Sạc mình để cố định 1 chỗ , mua về sử dụng được đúng 1 tuần thì hư sạc không vào, chất lượng quá kém
+
+  [2*] Gold=NEG | Pred=POS
+  Bản thân mình thấy cuốn sách này của bác bình thường, sách khá nhiều chương nhưng mình chỉ thích được 2 chương, nội dung khá lan man ( cảm nhận cá nhâ
+
+  [1*] Gold=NEG | Pred=POS
+  Bị bung nắp chưa đầy 1 tuần
+
+  [4*] Gold=NEG | Pred=POS
+  Máy nhìn bắt mắt, thương hiệu nổi tiếng, cộng khuyến mãi từ Tiki nên giá hấp dẫn, nhược điểm: chất liệu nhựa nhìn hơi rẻ tiền
+
+  [4*] Gold=NEG | Pred=POS
+  mình m73 70kg mặc size xl hơi trật. Chất liệu tương đối ổn !
+
+  [2*] Gold=NEG | Pred=POS
+  Mình chỉ đánh giá về dịch vụ của Tiki. Đây là lần đầu tiên mình gặp trường hợp như thế này. Mình được giao nhanh Tikinow. Nhưng sách có 1 số trang quá
+
+
+[DELIVERY] 54 errors / 500 (10.8%)
+--------------------------------------------------
+
+  >> FALSE POSITIVE (predict POS/NEG, gold=NONE) (8 cases)
+  [5*] Gold=NONE | Pred=POS
+  Đóng gói kỹ, nhận hàng còn nguyên k bị hư hao gì, mình đã dùng mùi khá thơm, bôi xong mấy tiếng đồng hồ mà không bị mũi cắn, xịn nè, để dành đi leo nú
+
+  [2*] Gold=NONE | Pred=POS
+  Tiki giao hàng chỉ bọc bằng lớp nilong bên ngoài , khi vận chuyển dẫn đến móp thùng ( không hài lòng về khâu đóng gói sản phẩm). Sản phẩm bị trầy nhiề
+
+  [4*] Gold=NONE | Pred=POS
+  Bình đẹp ko trầy xước, khả năng giữ nhiệt để dùng một thời gian nữa xem sao. Điểm trừ là nhà bán gói hàng quá sơ sài, không chắc chắn. Nếu shipper mà 
+
+  [4*] Gold=NONE | Pred=NEG
+  Sản phẩm tốt tuy nhiên lần đầu giao hàng giao ngay máy bị hỏng phải đổi trả 1 tuần sau mới lấy được máy mới
+
+  [4*] Gold=NONE | Pred=NEG
+  Mua nhiều lần trước cũng bị như vậy nhưng mình không phàn nàn vì mình ở xa, vận chuyển xa nên hay bị lỗi mình thông cảm, nhưng nhiều lần quá rồi đâm r
+
+  [3*] Gold=NONE | Pred=NEG
+  Nhìn thấy hình có tặng máy sáy nhưng Mua trễ ko được tặng máy sáy :(((. Máy sài tốt
+
+  [4*] Gold=NONE | Pred=NEG
+  Như giới thiệu, đun sôi 1,8l nước hết 5'30". Vì hàng dễ vỡ nên khi nhận hàng chỉ mở kiểm tra bình thủy tinh, khi sử dụng mới thấy móp méo miệng rót nư
+
+  [4*] Gold=NONE | Pred=POS
+  Vừa nhận hàng xong, mẫu đẹp. Trên hình có 2 sợi dây đeo, trong bộ mình nhận chỉ có 1 sợi dây, Tiki gửi thêm dùm mình nhé! Cảm ơn ah. Chưa dùng thử nên
+
+
+  >> FALSE NEGATIVE (predict NONE, gold=POS/NEG) (35 cases)
+  [5*] Gold=POS | Pred=NONE
+  Packaging vô cùng tốt, shipping an toàn và nhanh chóng, model và vật liệu không thể chê vào đâu
+
+  [4*] Gold=POS | Pred=NONE
+  Hàng gửi nhanh chóng, dễ sử dụng nhưng shop bán hàng ko chịu đầu tư dịch sang TV thì mọi người dễ dùng hơn
+
+  [1*] Gold=POS | Pred=NONE
+  giao nhanh,hang chat luong
+
+  [2*] Gold=NEG | Pred=NONE
+  Giao hàng ko đúng thời gian thông báo. Hàng vỏ ngoài ko sáng bóng có những vết trầy xước
+
+  [4*] Gold=POS | Pred=NONE
+  Em đã nhận được hàng,giao hàng nhanh.chưa sử dụng nên ko biết giữ nhiệt đc bao lâu
+
+  [3*] Gold=NEG | Pred=NONE
+  Quyển này nội dung khỏi bàn cải nha mọi người. Còn về hình thức đóng gói và vận chuyển gần đây của Tiki mình thấy thật sự tệ lắm luôn. Mình mua 4 quyể
+
+  [3*] Gold=NEG | Pred=NONE
+  Sách ko có seal, vận chuyển bị va đập nên bìa sau bị 1 vết, nhìn cực kì khó chịu. Ôi tr, ko seal thì cũng nên bọc kĩ chút cho mình chứ, làm ăn chán qu
+
+  [4*] Gold=POS | Pred=NONE
+  Giao hàng wa nhanh.đặt 21 gio hom nay hôm sau 9gio đã nhận đc hàng. Hàng đẹp. Chất lượng đang ***. Có điều để xuất xúe thương hiệu hàn quốc nhưng made
+
+
+  >> WRONG POLARITY (POS<->NEG) (11 cases)
+  [4*] Gold=POS | Pred=NEG
+  Đã lâu k mua hàng Tiki do nhà vận chuyển tào lao. Vừa nhận hàng do Viettelpost giao, em giao hàng rất dễ thương, khui sắn hàng cho kiểm tra. Đánh giá 
+
+  [3*] Gold=NEG | Pred=POS
+  Mình không khó tính lắm, nhưng mà nhận quyển sách xong thấy buồn quá. Không biết lỗi bên vận chuyển hay bên bán nữa. Sách tơi tả.
+
+  [4*] Gold=NEG | Pred=POS
+  nồi còn nguyên niêm phong mà bóc ra xem chỗ dây mayso bị xước mấy vết, các thành phía trong nhìn hơi cũ cũ, chưa sd nên chưa biết đc chất lượng, to hơ
+
+  [4*] Gold=NEG | Pred=POS
+  k hài lòng về nhân viên giao hàng
+
+  [3*] Gold=NEG | Pred=POS
+  Giao hàng mà quấn băng keo ko à , giao hàng là ko thích rui, nhân viện nói chuyên ko dễ thương, còn Hàng chưa xài nên ko bik tốt. Còn giá thì để 279k 
+
+  [3*] Gold=NEG | Pred=POS
+  Sản phẩm tốt, thiết kế hài hòa, có đế cao su chống trượt và rất êm khi đặt bình xuống bàn. Nếu nắp bình là 1 cái ca để uống nước thì sẽ là hoàn hảo. T
+
+  [3*] Gold=NEG | Pred=POS
+  Sp tốt, giao hàng hơi chậm
+
+  [4*] Gold=NEG | Pred=POS
+  Sách giao tiki vẫn luôn giao cực nhanh mình rất thích. Có điều dạo này nv ship hàng tiki hơi thiếu cute và tiki đóng gói cũng sơ sài hơn, sách mình cũ
+
+
+[PACKAGING] 54 errors / 500 (10.8%)
+--------------------------------------------------
+
+  >> FALSE POSITIVE (predict POS/NEG, gold=NONE) (7 cases)
+  [4*] Gold=NONE | Pred=POS
+  Sách thì ok mà phần bookcare kèm theo nhìn thấy chán
+
+  [1*] Gold=NONE | Pred=NEG
+  Sách đã qua sử dụng, nhiều trang bị nhăn và bẩn, bìa sách thì xước, không có lớp giấy bọc như khi mua sách mới.
+
+  [1*] Gold=NONE | Pred=NEG
+  Hàng giao bị lỗi, vỏ hộp cơm bị móp, yêu cầu đổi hàng
+
+  [3*] Gold=NONE | Pred=NEG
+  mình vừa nhận được sách, đây là lần đầu tiên mình mua sách trên tiki, giao hàng rất nhanh nhưng mình khá thất vọng về chất lượng sách. Bìa sách bị xướ
+
+  [3*] Gold=NONE | Pred=NEG
+  Bìa sách trầy nhiều nhìn cũ
+
+  [4*] Gold=NONE | Pred=NEG
+  Sách đẹp, giao hàng nhanh, nhưng bìa sách có chút rách,
+
+  [1*] Gold=NONE | Pred=NEG
+  Đó h mua sách trên tiki đồng ý là giá rẻ hơn ngoài 1 xíu nhưng sách nào cũng có lỗi nhỏ : “ ko bong tróc bao bì thì gáy sách bị cong... mà ko lẻ 30-40
+
+
+  >> FALSE NEGATIVE (predict NONE, gold=POS/NEG) (40 cases)
+  [5*] Gold=POS | Pred=NONE
+  Đóng gói kỹ, nhận hàng còn nguyên k bị hư hao gì, mình đã dùng mùi khá thơm, bôi xong mấy tiếng đồng hồ mà không bị mũi cắn, xịn nè, để dành đi leo nú
+
+  [5*] Gold=POS | Pred=NONE
+  Hàng chính hãng. Nguyên Seal. Chất lượng tuyệt hảo. Shop chuyên nghiệp, bao gói cẩn thận. Giao hàng rất nhanh. Giá rẻ nhất Việt Nam! Độ bền thì … còn 
+
+  [1*] Gold=NEG | Pred=NONE
+  Sách mua mới mà đóng gói làm sao bị rách hết một góc của quyển sách, mất giá trị
+
+  [5*] Gold=POS | Pred=NONE
+  Đầu tiên nhận hàng mình bị ấn tượng bởi hộp đựng kính rất hoành tráng. Tiki giao hàng cũng rất nhanh chóng. Còn đối với sản phẩm thì mình nhận thấy ki
+
+  [5*] Gold=POS | Pred=NONE
+  Packaging vô cùng tốt, shipping an toàn và nhanh chóng, model và vật liệu không thể chê vào đâu
+
+  [1*] Gold=NEG | Pred=NONE
+  Các bạn giao cho tôi hàng mới hay hàng trưng bày, hay hàng cũ? Cái hộp thì cũ mèm, nát như bị quăng ở xó. Bên ngoài ấm thì lem nhem. Cái tem dán thì n
+
+  [5*] Gold=POS | Pred=NONE
+  hàng chất lượng giá tốt, các đầu cáp cũng dc bọc cẩn thận' xài cáp này chả lo bị đứt. Lần sau lại ủng hộ shop
+
+  [3*] Gold=NEG | Pred=NONE
+  Quyển này nội dung khỏi bàn cải nha mọi người. Còn về hình thức đóng gói và vận chuyển gần đây của Tiki mình thấy thật sự tệ lắm luôn. Mình mua 4 quyể
+
+
+  >> WRONG POLARITY (POS<->NEG) (7 cases)
+  [4*] Gold=NEG | Pred=POS
+  giao hàng nhanh cực kỳ, đóng gói sách mà không có bao chống sốc nhưng may là sách không bị gì mấy. chất lượng sách tốt, thơm giấy mới, nội dung sách k
+
+  [3*] Gold=NEG | Pred=POS
+  Đóng gói không chắc chắn làm sách bị móp nhiều
+
+  [4*] Gold=NEG | Pred=POS
+  Bình đẹp ko trầy xước, khả năng giữ nhiệt để dùng một thời gian nữa xem sao. Điểm trừ là nhà bán gói hàng quá sơ sài, không chắc chắn. Nếu shipper mà 
+
+  [5*] Gold=NEG | Pred=POS
+  Tiki giao hàng thần tốc thật, đúng trong 2H có sản phẩm luôn mà không mất phí ship. Tôi đặt mua được lúc sản phẩm giảm giá chỉ còn 220K/gối - giá khá 
+
+  [3*] Gold=NEG | Pred=POS
+  Ngay khi mở hộp ra thì sách đã cong như này Tiki ơiiii, trước giờ về sách kể cả mua cũ hay mới mình đều rất quan trọng hình thức, nên nhận được quyển 
+
+  [1*] Gold=NEG | Pred=POS
+  Tiki đóng hàng cực kì cẩu thả, đáng lẽ nên lót thêm một miếng xốp hay muốn bảo vệ môi trường gì gì đấy thì ít nhất lót thêm cho mặt trước mặt sau hộp 
+
+  [4*] Gold=NEG | Pred=POS
+  Sách thì không có j để chê r, cái ko ổn là cách gói hàng của tiki nhé 😃 . Sách chứ là cái j đâu mà ko có tí giấy xốp hay bọc chống sốc j luôn. Chỉ có 
+
+
+[SERVICE] 108 errors / 500 (21.6%)
+--------------------------------------------------
+
+  >> FALSE POSITIVE (predict POS/NEG, gold=NONE) (1 cases)
+  [5*] Gold=NONE | Pred=NEG
+  Chưa bàn đến sách như nào nhé, nhưng mà mình mua 2 quyển sách, shop lại đóng gói cho mình như này, mình khó chịu kinh khủng í. 2 quyển sách bằng có 1 
+
+
+  >> FALSE NEGATIVE (predict NONE, gold=POS/NEG) (105 cases)
+  [5*] Gold=POS | Pred=NONE
+  Tai nghe quá tốt. Giá rất tốt. Giao hàng nhanh. Cảm ơn shop
+
+  [5*] Gold=POS | Pred=NONE
+  Đóng gói kỹ, nhận hàng còn nguyên k bị hư hao gì, mình đã dùng mùi khá thơm, bôi xong mấy tiếng đồng hồ mà không bị mũi cắn, xịn nè, để dành đi leo nú
+
+  [5*] Gold=POS | Pred=NONE
+  BÊN SHOP ĐÓNG GÓI CẨN THẬN, RẤT HÀI LÒNG. SẼ ĐÁNH GIÁ SAU KHI DÙNG SẢN PHẨM. TẶNG SHOP 5SAO
+
+  [4*] Gold=NEG | Pred=NONE
+  Sách thì ok mà phần bookcare kèm theo nhìn thấy chán
+
+  [2*] Gold=POS | Pred=NONE
+  Bản thân mình thấy cuốn sách này của bác bình thường, sách khá nhiều chương nhưng mình chỉ thích được 2 chương, nội dung khá lan man ( cảm nhận cá nhâ
+
+  [5*] Gold=POS | Pred=NONE
+  Đầu tiên nhận hàng mình bị ấn tượng bởi hộp đựng kính rất hoành tráng. Tiki giao hàng cũng rất nhanh chóng. Còn đối với sản phẩm thì mình nhận thấy ki
+
+  [2*] Gold=NEG | Pred=NONE
+  Tiki giao hàng chỉ bọc bằng lớp nilong bên ngoài , khi vận chuyển dẫn đến móp thùng ( không hài lòng về khâu đóng gói sản phẩm). Sản phẩm bị trầy nhiề
+
+  [2*] Gold=NEG | Pred=NONE
+  Em thấy chỉ có bình order,không thấy hàng tặng đâu ạ.
+
+
+  >> WRONG POLARITY (POS<->NEG) (2 cases)
+  [5*] Gold=NEG | Pred=POS
+  Máy khá là mạnh, tuy nhiên là phiếu bảo hành thì mình thấy sao mình nhận lại là giấy phôt nên rất hoang mang ko biết rằng có dc chế độ bảo hành ko. Th
+
+  [3*] Gold=NEG | Pred=POS
+  Đã nhận hàng - giao đúng giờ - Nhưng nồi bị trầy - không biết được hỗ trợ đổi hay như nào - Hiện tại chưa xử dụng nên chưa nói về chất lượng.
+
+
+[AUTHENTICITY] 77 errors / 500 (15.4%)
+--------------------------------------------------
+
+  >> FALSE POSITIVE (predict POS/NEG, gold=NONE) (4 cases)
+  [1*] Gold=NONE | Pred=NEG
+  Đặt size L mà giao XL ....
+
+  [3*] Gold=NONE | Pred=NEG
+  Hình như mấy ông dạy đa cấp lấy ý tưởng từ cuốn này!
+
+  [5*] Gold=NONE | Pred=NEG
+  Sách mới được nhà xuất bản Trẻ xuất bản lần đầu tiên vào tháng 1 năm 2019. Tác giả, giáo sư, kỹ sư Phan Văn Trường năm nay đã hơn 70 tuổi. Năm 17 tuổi
+
+  [5*] Gold=NONE | Pred=NEG
+  Quần chất lượng tốt so với giá thành. Mình xem gợi ý thì là size L nhưng mình đặt size L thì lại vừa. Mọi người đặt thì tăng lên 1-2 size so với gợi ý
+
+
+  >> FALSE NEGATIVE (predict NONE, gold=POS/NEG) (71 cases)
+  [3*] Gold=NEG | Pred=NONE
+  Gối khá bé, và nghe nhiều nhận xét là gối cứng nên mình mới mua, nhưng lúc nhận thấy chả cứng tẹo nào luôn, khá là xẹp và thấp so với tưởng tượng của 
+
+  [2*] Gold=NEG | Pred=NONE
+  nhìn thì đẹp mà lúc dùng không tiện chút nào. đố bạn nào múc đồ ăn nóng vô rồi cầm tay không gài được nắp á. Ban đầu tưởng hộp đựng 2 lớp, ai nhè là c
+
+  [4*] Gold=NEG | Pred=NONE
+  Van đã bị vặn ra nên không biết chất và lượng thế nào
+
+  [3*] Gold=POS | Pred=NONE
+  Ống hút giống hình, hơi mềm
+
+  [5*] Gold=POS | Pred=NONE
+  Đầu tiên nhận hàng mình bị ấn tượng bởi hộp đựng kính rất hoành tráng. Tiki giao hàng cũng rất nhanh chóng. Còn đối với sản phẩm thì mình nhận thấy ki
+
+  [4*] Gold=POS | Pred=NONE
+  Máy nhìn bắt mắt, thương hiệu nổi tiếng, cộng khuyến mãi từ Tiki nên giá hấp dẫn, nhược điểm: chất liệu nhựa nhìn hơi rẻ tiền
+
+  [3*] Gold=NEG | Pred=NONE
+  Sản phẩm tệ hơn quẳng cao.
+
+  [1*] Gold=NEG | Pred=NONE
+  Sách đã qua sử dụng, nhiều trang bị nhăn và bẩn, bìa sách thì xước, không có lớp giấy bọc như khi mua sách mới.
+
+
+  >> WRONG POLARITY (POS<->NEG) (2 cases)
+  [1*] Gold=NEG | Pred=POS
+  Sử dụng chưa tới 10 lần, mà giờ máy đơ ko xoay tròn được nữa, ấn xuống ko những ko xoay được mà còn phát tiếng kêu lạ, không nghĩ tiki giao hàng chính
+
+  [5*] Gold=POS | Pred=NEG
+  Sản phẩm có chất lượng đúng như mô tả, đóng gói chắc chắn, rất đáng tiền, giao hàng nhanh. P/s: ko có thời gian chụp hình nên mình lấy đỡ hình trên mạ

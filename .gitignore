@@ -1,0 +1,46 @@
+# === Temp / archive files (not part of the repo) ===
+temp/
+
+# === LaTeX source (only push the PDF) ===
+docs/final_report/
+
+# === Large model weights ===
+*.pt
+*.pth
+*.bin
+*.onnx
+models/vncorenlp/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# === Jupyter Notebook checkpoints ===
+.ipynb_checkpoints/
+
+# === Virtual environments ===
+venv/
+.venv/
+env/
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Misc ===
+*.zip
+*.log

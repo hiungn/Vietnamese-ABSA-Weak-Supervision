@@ -1,0 +1,169 @@
+body {
+  font-family: Arial, sans-serif;
+  min-width: 320px;
+  padding: 10px;
+  background: #fafafa;
+}
+
+h2 {
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+
+.tabs button {
+  flex: 1;
+  border: none;
+  background: #e0e0e0;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.tabs button.active {
+  background: #007bff;
+  color: white;
+}
+
+.review-item {
+  background: white;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#tiki-sentiment-panel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 12px 14px;
+  width: 320px;
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+  max-height: 80vh;
+  overflow-y: auto;
+  backdrop-filter: blur(4px);
+}
+
+#tiki-sentiment-panel h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+#progress-info {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+#progress-bar {
+  height: 8px;
+  width: 0%;
+  background: #007bff;
+  border-radius: 4px;
+  transition: width 0.3s ease-in-out;
+}
+
+#review-count {
+  font-size: 13px;
+  margin-top: 8px;
+  color: #222;
+}
+
+#review-preview {
+  max-height: 280px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding-right: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#review-preview div {
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#tiki-analyze-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  z-index: 9999;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: background 0.2s;
+}
+
+#tiki-analyze-btn:hover {
+  background: #0056b3;
+}
+
+#sentiment-bar-container {
+  background: linear-gradient(to right, #d62728, #ffbf00, #2ca02c);
+  height: 18px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.3);
+}
+
+#sentiment-bar-container div {
+  transition: all 0.5s ease;
+}
+
+
+.analyze-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 99999;
+}
+
+.stop-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#tiki-sentiment-panel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 320px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 99999;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.tiki-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

@@ -1,0 +1,24 @@
+# Emoji tiêu cực → map thành [EMOJI_NEG]
+# Mỗi dòng 1 emoji. Dòng bắt đầu bằng # là comment.
+😞
+😭
+😡
+😢
+😥
+😔
+❌
+🤧
+😠
+😩
+😫
+😓
+💔
+😒
+🙁
+☹️
+😾
+😿
+🤬
+😖
+😣
+😪

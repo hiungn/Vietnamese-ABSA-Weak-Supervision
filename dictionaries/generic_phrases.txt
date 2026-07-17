@@ -1,0 +1,29 @@
+# Generic single-phrase reviews → drop (quá ngắn, không đủ context ABSA)
+# Mỗi dòng 1 phrase (lowercase, strip). Dòng bắt đầu bằng # là comment.
+ok
+ổn
+tốt
+good
+nice
+đẹp
+hay
+hài lòng
+sản phẩm tốt
+giao hàng nhanh
+hàng đẹp
+chất lượng
+rất tốt
+tốt lắm
+quá tốt
+ok lắm
+ổn lắm
+sp ok
+rất ổn
+hài lòng lắm
+tuyệt vời
+ok thôi
+.
+..
+...
+ok!
+tốt!

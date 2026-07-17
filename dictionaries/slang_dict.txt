@@ -1,0 +1,66 @@
+# Slang / abbreviation / negation normalization dictionary
+# Format: pattern→replacement  (dùng → U+2192 làm separator, KHÔNG dùng | vì | là regex alternation)
+# Dòng bắt đầu bằng # là comment. Dòng rỗng bị bỏ qua.
+# Thứ tự quan trọng: cụm dài / cụm cụ thể trước, từ đơn sau.
+# Regex pattern dùng \b cho word boundary. Flags: IGNORECASE luôn bật.
+# Dùng (?<!\d) và (?!\s*\d) để tránh replace số (vd: 60kg, 30k)
+# Prefix LITERAL: → loader dùng re.escape(), không treat như regex
+
+# ── E-commerce (cụm dài trước) ────────────────────────────────────────────
+\bmiễn phí giao hàng\b→miễn phí giao hàng
+\bfreeship\b→miễn phí giao hàng
+\bshipper\b→người giao hàng
+\bship\b→giao hàng
+\bfake\b→hàng giả
+\bauth\b→chính hãng
+\bseal\b→niêm phong
+\bbill\b→hóa đơn
+
+# ── Viết tắt thông dụng ───────────────────────────────────────────────────
+\bsp\b→sản phẩm
+\bsl\b→số lượng
+\bbh\b→bảo hành
+\bđh\b→đơn hàng
+\bhsd\b→hạn sử dụng
+\bck\b→chuyển khoản
+\bntn\b→như thế nào
+\b(thks|tks|ty)\b→cảm ơn
+\bđc\b→được
+\bdc\b→được
+\bvs\b→với
+\bms\b→mới
+\b(sd|sài|xài)\b→sử dụng
+\br\b→rồi
+
+# ── Teencode cảm xúc ──────────────────────────────────────────────────────
+# vcl/vãi: intensifier — map sang "rất" để giữ cường độ cho LF sentiment
+# (PhoBERT thấy OOV nếu không normalize)
+\b(vcl|vcln|vãi|vl)\b→rất
+# iu/iu thương: cụm dài trước
+\biu thương\b→yêu thương
+\biu\b→yêu
+
+# ── Fixed expressions / idioms — map trực tiếp để tránh sarcasm trap ──────
+# Cụm có "không" nhưng nghĩa TÍCH CỰC → map sang token rõ ràng TRƯỚC khi negation normalize
+LITERAL:không thể chê vào đâu được→rất tốt
+LITERAL:không chê vào đâu được→rất tốt
+LITERAL:không có gì để phàn nàn→rất hài lòng
+LITERAL:không có gì chê→rất tốt
+LITERAL:hết nước chấm→rất tốt
+LITERAL:hết ý kiến→rất tốt
+LITERAL:quá trời luôn→rất tốt
+LITERAL:không ngờ→bất ngờ tích cực
+# Cụm có từ tích cực nhưng nghĩa TIÊU CỰC → map sang token rõ ràng
+LITERAL:treo đầu dê bán thịt chó→hàng giả mô tả sai
+LITERAL:bán hàng treo đầu dê→hàng giả mô tả sai
+# Sarcasm thời gian giao hàng: xử lý trong LF (cần context window, không phải simple replacement)
+
+# ── Phủ định (negation normalization — QUAN TRỌNG) ────────────────────────
+\bhông\b→không
+\bhem\b→không
+\bchả\b→không
+\bko\b→không
+# kg/kh/k: tránh match số (60kg, 30k) → dùng negative lookbehind/lookahead
+(?<!\d)\bkg\b(?!\s*\d)→không
+(?<!\d)\bkh\b(?!\s*\d)→không
+(?<!\d)\bk\b(?!\s*\d)→không

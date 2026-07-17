@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Tiki ABSA Analyzer",
+  "version": "1.0",
+  "description": "Phân tích cảm xúc theo khía cạnh (ABSA) cho review sản phẩm Tiki.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://tiki.vn/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://tiki.vn/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon.jpg",
+    "128": "icons/icon.jpg"
+  }
+}
